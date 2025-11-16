@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+:root {
+  --fondo: #0f2a35; /* fondo principal */
+  --inputs: #163543;/* inputs */
+  --text: #e7fbf6;/* texto principal */
+  --text-secu: #b8d7d0; /* texto secundario */
+  --hover: #1dc99f;/* acento (input email y botón) */
+    --border: #ffffff0f; /*border input*/
+    --fondo_white: #cfd8e1; /*fondo blanco*/
+    --sombra: #00000070; 
+}

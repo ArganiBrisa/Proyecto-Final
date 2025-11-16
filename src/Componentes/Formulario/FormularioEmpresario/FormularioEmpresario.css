@@ -1,0 +1,144 @@
+.formulario_empresarios{
+    display: flex;
+}
+
+.form_info_empresa>.parrafo_extra{
+    display: none;
+}
+
+.llenar_form_empresa{ /*contenedor secundario formulario */
+    box-sizing: border-box;
+    background-color: var(--fondo);
+    color: var(--text);
+    width: 60%;
+    padding: 2em;
+}
+.llenar_form_empresa>h3{
+    padding: 0.5em 0;
+    font-size: 2em;
+}
+.llenar_form_empresa>div>input,textarea,select{
+    box-sizing: border-box;
+    background-color: var(--inputs);
+    width: 100%;
+    height: 3em;
+    margin: 1em 0;
+    padding: 0.5em;
+    border-radius: 1em;
+}
+
+.llenar_form_empresa>div>input:hover,textarea:hover{
+    background-color: var(--hover);
+}
+
+
+.form_info_empresa{ /*contenedor secundario informacion */
+    box-sizing: border-box;
+    width: 40%;
+    background-color: var(--hover);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2em;
+}
+.form_info_empresa>h2{
+    color: var(--fondo);
+    font-size: 3.4em;
+    font-weight: bold;
+    padding-bottom: 0.2em;
+}
+.form_info_empresa>p{
+    color: var(--text);
+    font-size: 1.2em;
+}
+
+/*boton Aceptar*/
+.form_btn_empre{
+    text-align: center;
+    margin-top: 2em ;
+}
+.btn_empre{
+    background-color: var(--hover);
+    padding: 0.8em 1.6em;
+    border-radius: 1em;
+    border: 2px solid var(--border);
+}
+
+@media (max-width: 1200px) {
+.form_info_empresa>h2{
+    font-size: 2.8em;
+}
+.form_info_empresa>p{
+    font-size: 1em;
+}
+}
+
+@media (max-width: 980px) {
+.form_info_empresa>h2{
+    font-size: 2.4em;
+}
+.form_info_empresa>p{
+    font-size: 0.9em;
+}
+}
+
+@media (max-width: 790px) {
+
+.formulario_empresarios{
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.llenar_form_empresa{ /*contenedor secundario formulario */
+    width: 100%;
+}
+
+.form_info_empresa{ /*contenedor secundario informacion */
+    box-sizing: border-box;
+    width: 100%;
+    background-color: var(--hover);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2em 1em;
+}
+.form_info_empresa>h2{
+    color: var(--fondo);
+    font-size: 2.8em;
+    text-align: center;
+    padding-bottom: 0.3em;
+}
+.form_info_empresa>p{
+    display: none;
+}
+.form_info_empresa>.parrafo_extra{
+    font-size: 1em;
+    display:  block;
+    text-align: left;
+}
+
+.llenar_form_empresa>h3{
+    font-size: 1.8em;
+}
+
+}
+
+@media (max-width: 530px) {
+
+.form_info_empresa>h2{
+    font-size: 2.4em;
+}
+.form_info_empresa>p{
+    display: none;
+}
+.form_info_empresa>.parrafo_extra{
+    font-size: 0.8em;
+}
+
+.llenar_form_empresa>h3{
+    font-size: 1.6em;
+}
+
+}

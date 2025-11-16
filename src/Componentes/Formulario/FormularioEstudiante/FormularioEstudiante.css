@@ -1,0 +1,141 @@
+.formulario_Estudiantes{ /*contenedor principal*/
+    display: flex;
+}
+
+.form_info>.parrafo_extra_estudiante{
+    display: none;
+}
+
+.form_info{ /*contenedor secundario informacion */
+    box-sizing: border-box;
+    width: 40%;
+    background-color: var(--hover);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2em;
+}
+.form_info>h2{
+    color: var(--fondo);
+    font-size: 3.5em;
+    font-weight: bold;
+    margin-bottom: 0.2em;
+}
+.form_info>p{
+    color: var(--text);
+    font-size: 1.2em;
+}
+
+.llenar_form{ /*contenedor secundario formulario */
+    box-sizing: border-box;
+    background-color: var(--fondo);
+    color: var(--text);
+    width: 60%;
+    padding: 2em;
+}
+.llenar_form>h3{
+    padding: 0.5em 0;
+    font-size: 2em;
+}
+.llenar_form>div>input,textarea{
+    background-color: var(--inputs);
+    width: 100%;
+    margin: 1em 0;
+    padding: 0.5em;
+    border-radius: 1em;
+}
+
+.llenar_form>div>input:hover,textarea:hover{
+    background-color: var(--hover);
+}
+
+/*boton Aceptar*/
+.form_btn_estudiante{
+    text-align: center;
+    margin-top: 2em ;
+}
+.btn_estudiante{
+    background-color: var(--hover);
+    padding: 0.8em 1.6em;
+    border-radius: 1em;
+    border: 2px solid var(--border);
+}
+
+
+@media (max-width: 1100px) {
+.form_info>h2{
+    font-size: 2.8em;
+}
+.form_info>p{
+    font-size: 1em;
+}
+}
+
+@media (max-width: 940px) {
+.form_info>h2{
+    font-size: 2.4em;
+}
+.form_info>p{
+    font-size: 0.9em;
+}
+}
+
+@media (max-width: 790px) {
+
+.formulario_Estudiantes{
+    display: flex;
+    flex-direction: column;
+}
+
+.llenar_form{ /*contenedor secundario formulario */
+    width: 100%;
+}
+
+.form_info{ /*contenedor secundario informacion */
+    box-sizing: border-box;
+    width: 100%;
+    background-color: var(--hover);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2em 1em;
+}
+.form_info>h2{
+    color: var(--fondo);
+    font-size: 3em;
+    text-align: center;
+}
+.form_info>p{
+    display: none;
+}
+.form_info>.parrafo_extra_estudiante{
+    font-size: 1em;
+    display:  block;
+    text-align: left;
+}
+
+.llenar_form>h3{
+    font-size: 1.8em;
+}
+
+}
+
+@media (max-width: 530px) {
+
+.form_info>h2{
+    font-size: 2.4em;
+}
+.form_info>p{
+    display: none;
+}
+.form_info>.parrafo_extra{
+    font-size: 0.8em;
+}
+
+.llenar_form>h3{
+    font-size: 1.6em;
+}
+
+}

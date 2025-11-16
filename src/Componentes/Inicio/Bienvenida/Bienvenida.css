@@ -1,0 +1,107 @@
+.Bienvenida_contenedor{
+    box-sizing: border-box;
+    font: 400 16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+    width: 100%;
+    height: 100vh;
+    background-color: var(--fondo);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.bienvenida_titulo{
+    box-sizing: border-box;
+    text-align: center;
+    margin-bottom: 2.6em;
+}
+.bienvenida_p{
+    box-sizing: border-box;
+    text-align: center;
+    width: 45em;
+    background-color: var(--inputs);
+    border-radius: 1em;
+    padding: 0 1em ;
+}
+
+.bienvenida_titulo>h1{
+    background-color: var(--inputs);
+    font-size: 5em;
+    font-weight: 900;
+    padding: 0.5em;
+    border-radius: 0.5em;
+}
+.bienvenida_p>p{
+    font-weight: 500;
+    font-size: 1.4em;
+    color: var(--hover);
+    padding: 0.5em;
+}
+.invisible_bienvenida{
+    display: none;
+}
+
+@media (max-width: 1000px) {
+.Bienvenida_contenedor{
+    padding: 6em;
+    justify-content: center;
+
+}
+.bienvenida_titulo{
+    margin-bottom: 2em;
+    width: 46em;
+}
+.bienvenida_p{
+    text-align: center;
+    width: 40em;
+}
+
+.bienvenida_titulo>h1{
+    font-size: 4em;
+}
+.bienvenida_p>p{
+    font-weight: 500;
+    font-size: 1.1em;
+}
+}
+
+
+@media (max-width: 740px) {
+.bienvenida_titulo{
+    width: 38em;
+}
+.bienvenida_p{
+    width: 34em;
+}
+
+.bienvenida_titulo>h1{
+    font-size: 3.2em;
+}
+.bienvenida_p>p{
+    font-weight: 400;
+    font-size: 1em;
+}
+}
+
+@media (max-width: 600px) {
+.bienvenida_titulo{
+    width: 29em;
+}
+.bienvenida_titulo>h1{
+    font-size: 2.65em;
+}
+.invisible_bienvenida{
+    display: block;
+}
+.visible_bienvenida{
+    display: none;
+}
+.bienvenida_p{
+width: 28em;
+}
+.bienvenida_p>p{
+    font-weight: 400;
+    font-size: 1em;
+}
+}

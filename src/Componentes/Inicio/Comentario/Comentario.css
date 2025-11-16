@@ -1,0 +1,81 @@
+
+.comentario-form{
+    font: 400 16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+    background-color: var(--fondo);
+    color: var(--text);
+    box-sizing: border-box;
+    padding: 5em 3em ;
+    width: 100%;
+}
+
+.principal_form{
+    box-sizing: border-box;
+}
+.principal_form>h2{
+    font-size: 2em;
+    margin-bottom: 0.2em;
+}
+
+div>input,textarea{
+    display: flex;
+}
+
+.formulario>div{
+    margin-top: 2em;
+}
+
+.formulario>div>label{
+    font-weight: 600;
+}
+
+.formulario>div>input,.comentario{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1.4em;
+    border-radius: 0.6em;
+    margin-top: 1em;
+    background-color:var(--inputs);
+    color: var(--text);
+    border: 2px solid var(--border);
+}
+.formulario>div>.comentario{
+    height: 10em;
+    padding: 1em;
+    border-radius: 0.6em;
+}
+
+/*Terminos*/
+.aceptar_terminos>span{
+    margin: 0 0.4em;
+}
+
+/*boton Aceptar*/
+.form_btn{
+    text-align: center;
+    margin: 0;
+}
+.btn{
+    background-color: #17a98c;
+    padding: 0.8em 1.6em;
+    border-radius: 1em;
+    border: 2px solid var(--border);
+}
+
+/*Hover*/
+.formulario>div>input:hover,select:hover{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1.4em;
+    border-radius: 0.6em;
+    margin-top: 1em;
+    background-color:var(--hover);
+    color: var(--text);
+    border: 2px solid var(--border);
+}
+.btn:hover{
+    background-color: #17a98c;
+    padding: 0.8em 1.6em;
+    border-radius: 1em;
+    border: 2px solid var(--border);
+    color: var(--text);
+}
